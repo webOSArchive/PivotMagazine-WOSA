@@ -1,0 +1,60 @@
+{
+ "figures": [
+  {
+   "src": "Issues/2026-Winter/staging/page3/lunacy.png",
+   "shape": "rect",
+   "pad": 16,
+   "portrait": {
+    "box": [
+     579,
+     78,
+     137,
+     150
+    ]
+   },
+   "landscape": {
+    "box": [
+     835,
+     78,
+     137,
+     150
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page3/lunacy-devices.webp",
+   "shape": "rect",
+   "pad": 14,
+   "frame": true,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     52,
+     631,
+     664,
+     290
+    ],
+    "crop": [
+     0,
+     230,
+     1280,
+     560
+    ]
+   },
+   "landscape": {
+    "box": [
+     534,
+     420,
+     440,
+     245
+    ],
+    "crop": [
+     0,
+     232,
+     1280,
+     728
+    ]
+   }
+  }
+ ]
+}

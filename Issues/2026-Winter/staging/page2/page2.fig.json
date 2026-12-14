@@ -1,0 +1,155 @@
+{
+ "figures": [
+  {
+   "src": "Issues/2026-Winter/staging/page2/HP-weOS.jpg",
+   "shape": "rect",
+   "pad": 16,
+   "frame": true,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     404,
+     250,
+     312,
+     171
+    ]
+   },
+   "landscape": {
+    "box": [
+     362,
+     215,
+     300,
+     165
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page2/icon_1_5_3.png",
+   "shape": "rect",
+   "pad": 8,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     411,
+     442,
+     64,
+     64
+    ]
+   },
+   "landscape": {
+    "box": [
+     363,
+     398,
+     64,
+     64
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page2/icon_1_1_8.png",
+   "shape": "rect",
+   "pad": 8,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     489,
+     442,
+     64,
+     64
+    ]
+   },
+   "landscape": {
+    "box": [
+     441,
+     398,
+     64,
+     64
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page2/nova_48.png",
+   "shape": "rect",
+   "pad": 8,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     567,
+     442,
+     64,
+     64
+    ]
+   },
+   "landscape": {
+    "box": [
+     519,
+     398,
+     64,
+     64
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page2/modern_combat_sandstorm_palm_48.png",
+   "shape": "rect",
+   "pad": 8,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     645,
+     442,
+     64,
+     64
+    ]
+   },
+   "landscape": {
+    "box": [
+     597,
+     398,
+     64,
+     64
+    ]
+   }
+  },
+  {
+   "src": "Issues/2011/en/page6/images/portrait-bg.jpg",
+   "shape": "rect",
+   "pad": 8,
+   "crop": [
+    0,
+    830,
+    768,
+    117
+   ],
+   "feather_top": 30,
+   "portrait": {
+    "box": [
+     0,
+     830,
+     768,
+     117
+    ]
+   }
+  },
+  {
+   "src": "Issues/2011/en/page6/images/landscape-bg.jpg",
+   "shape": "rect",
+   "pad": 8,
+   "crop": [
+    0,
+    588,
+    1024,
+    103
+   ],
+   "feather_top": 30,
+   "landscape": {
+    "box": [
+     0,
+     588,
+     1024,
+     103
+    ]
+   }
+  }
+ ]
+}

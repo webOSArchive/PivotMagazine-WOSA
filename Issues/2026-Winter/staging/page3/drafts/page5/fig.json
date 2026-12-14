@@ -1,0 +1,48 @@
+{
+ "figures": [
+  {
+   "src": "Issues/2026-Winter/staging/page3/luneos-mark.png",
+   "shape": "rect",
+   "pad": 16,
+   "portrait": {
+    "box": [
+     566,
+     78,
+     150,
+     150
+    ]
+   },
+   "landscape": {
+    "box": [
+     822,
+     78,
+     150,
+     150
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page3/architecture.png",
+   "shape": "rect",
+   "pad": 14,
+   "frame": true,
+   "shadow": true,
+   "portrait": {
+    "box": [
+     52,
+     652,
+     664,
+     269
+    ]
+   },
+   "landscape": {
+    "box": [
+     534,
+     478,
+     440,
+     178
+    ]
+   }
+  }
+ ]
+}

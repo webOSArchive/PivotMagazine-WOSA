@@ -1,0 +1,119 @@
+{
+ "figures": [
+  {
+   "src": "Issues/2026-Winter/staging/page4/jellyfin.png",
+   "shape": "rect",
+   "pad": 6,
+   "shadow": true,
+   "label": "Jellyfin",
+   "portrait": {
+    "box": [
+     52,
+     505,
+     88,
+     88
+    ]
+   },
+   "landscape": {
+    "box": [
+     534,
+     368,
+     72,
+     72
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page4/jukie.png",
+   "shape": "rect",
+   "pad": 6,
+   "shadow": true,
+   "label": "Jukie",
+   "portrait": {
+    "box": [
+     196,
+     505,
+     88,
+     88
+    ]
+   },
+   "landscape": {
+    "box": [
+     626,
+     368,
+     72,
+     72
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page4/lunecast.png",
+   "shape": "rect",
+   "pad": 6,
+   "shadow": true,
+   "label": "LuneCast",
+   "portrait": {
+    "box": [
+     340,
+     505,
+     88,
+     88
+    ]
+   },
+   "landscape": {
+    "box": [
+     718,
+     368,
+     72,
+     72
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page4/vvvvv.png",
+   "shape": "rect",
+   "pad": 6,
+   "shadow": true,
+   "label": "VVVVVV",
+   "portrait": {
+    "box": [
+     484,
+     505,
+     88,
+     88
+    ]
+   },
+   "landscape": {
+    "box": [
+     810,
+     368,
+     72,
+     72
+    ]
+   }
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page4/youtube.png",
+   "shape": "rect",
+   "pad": 6,
+   "shadow": true,
+   "label": "YouTube",
+   "portrait": {
+    "box": [
+     628,
+     505,
+     88,
+     88
+    ]
+   },
+   "landscape": {
+    "box": [
+     902,
+     368,
+     72,
+     72
+    ]
+   }
+  }
+ ]
+}

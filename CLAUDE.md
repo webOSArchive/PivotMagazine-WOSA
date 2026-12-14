@@ -232,6 +232,16 @@ python3 Tools/preview/serve.py                # preview locally, see Tools/READM
 
 When ready to ship, either point `gen-device-manifest.py --issue Issues/2026-Summer` directly at the new folder for publishing, or replace `Issues/Current`'s contents with the finished issue first (keeping `Issues/Current` as the one canonical "what's live" folder) — either works, `gen-device-manifest.py`'s `--issue` flag defaults to `Issues/Current` but accepts any issue folder.
 
+### Cover-art variants (same issue, different cover)
+
+An issue can ship in variants that differ only in cover art -- e.g. `Issues/2026-Winter` (generic cover, runs until replaced) and `Issues/2026-Winter-Holiday` (seasonal cover, runs through the new year). Author all content in the **base** issue, then:
+
+```bash
+python3 Tools/sync-variant.py --base Issues/2026-Winter --variant Issues/2026-Winter-Holiday
+```
+
+This copies everything except `{lang}/page0/images/` (the variant owns its cover art), removes variant-only strays, and regenerates the variant's `en` manifest (pass `--lang` for others). Variants carry `"variantOf"` and stay `"draft": true` in `issue.json` so only the base appears in the web reader. To publish, point `gen-device-manifest.py --issue` at the variant while the season lasts, then re-publish the base with a **higher `--version`** to switch back (devices only update on a strictly higher version).
+
 ---
 
 ## The web reader (www.webosarchive.org/pivot/magazine/)
