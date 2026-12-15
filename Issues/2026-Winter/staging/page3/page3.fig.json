@@ -1,6 +1,17 @@
-{"section_figures": [
-  {"src": "Issues/2026-Winter/staging/page3/community-edition.png", "mask": "circle"},
-  {"src": "Issues/2026-Winter/staging/page3/lunacy.png"},
-  {"src": "Issues/2026-Winter/staging/page3/luneos-mark.png"}
+{
+ "section_figures": [
+  {
+   "src": "Issues/2026-Winter/staging/page3/openwebos_stacked.png"
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page3/lunacy.png"
+  },
+  {
+   "src": "Issues/2026-Winter/staging/page3/luneos-mark.png"
+  }
  ],
- "section_fig_height": {"portrait": 96, "landscape": 84}}
+ "section_fig_height": {
+  "portrait": 96,
+  "landscape": 84
+ }
+}
