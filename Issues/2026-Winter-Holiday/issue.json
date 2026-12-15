@@ -1,8 +1,7 @@
 {
-    "title": "Pivot: Winter 2026 (Holiday cover)",
+    "title": "Pivot: Winter 2026 (Holiday edition)",
     "date": "2026-12-14",
-    "description": "Same issue as 2026-Winter with seasonal cover art; runs through the new year. Never published to the web reader.",
+    "description": "Pivot returns after 15 years, with a recap of 2026 -- our best year yet!",
     "languages": ["en"],
-    "variantOf": "2026-Winter",
-    "draft": true
+    "variantOf": "2026-Winter"
 }
